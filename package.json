@@ -1,5 +1,5 @@
 {
-  "name": "@rtuin/mcp-mermaid-validator",
+  "name": "@iflow-mcp/mcp-mermaid-validator",
   "version": "0.7.0",
   "description": "An MCP server that validates mermaid diagrams",
   "author": "Richard Tuin",
